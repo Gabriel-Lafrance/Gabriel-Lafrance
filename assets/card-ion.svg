@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="472" height="168" viewBox="0 0 472 168" role="img" aria-label="Ion Engine - Local Rust &amp; CUDA inference from scratch (no llama.cpp).">
+  <!-- Chamfered card plate -->
+  <polygon points="14,1 471,1 471,154 458,167 1,167 1,14" fill="#0e0e14" stroke="rgba(236, 235, 230, 0.28)" stroke-width="1.2" />
+  <!-- Left accent rail -->
+  <rect x="1" y="17" width="3" height="137" fill="#38c4ff" />
+  <!-- Subtle top-right corner bracket -->
+  <polyline points="458,1 471,1 471,14" fill="none" stroke="#38c4ff" stroke-width="1.6" />
+
+  <!-- Top row: category + scope badge -->
+  <text x="22" y="28" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.3" fill="#38c4ff">INFERENCE ENGINE</text>
+  <text x="452" y="28" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" letter-spacing="0.9" fill="#6e707d">@BESKARS-CODE</text>
+
+  <!-- Project Title -->
+  <text x="22" y="58" font-family="'Bahnschrift', 'DIN Alternate', 'Franklin Gothic Medium', 'Segoe UI', system-ui, sans-serif" font-size="24" font-weight="700" letter-spacing="0.4" fill="#ecebe6">Ion Engine</text>
+  <text x="452" y="56" text-anchor="end" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="14" fill="#acadb4">-&gt;</text>
+
+  <!-- 2-line crisp description -->
+  <text x="22" y="86" font-family="'Segoe UI', 'Helvetica Neue', Arial, system-ui, sans-serif" font-size="13.5" fill="#acadb4">Local Rust &amp; CUDA inference from scratch (no llama.cpp).</text>
+  <text x="22" y="106" font-family="'Segoe UI', 'Helvetica Neue', Arial, system-ui, sans-serif" font-size="13.5" fill="#acadb4">Runs Qwen4 35B + 1M context on one 16 GB RTX 5080.</text>
+
+  <!-- Divider + concrete proof footer -->
+  <line x1="22" y1="126" x2="450" y2="126" stroke="rgba(236, 235, 230, 0.18)" stroke-width="1" />
+  <text x="22" y="148" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.8" font-weight="700" letter-spacing="0.7" fill="#fcee0a">477 TOK/S · 49 MS TTFT · 48% TO 70% LESS ENERGY</text>
+</svg>
