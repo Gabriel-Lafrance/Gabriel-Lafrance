@@ -9,9 +9,7 @@
     }
   </style>
 
-  <!-- Outer chamfered void plate -->
   <polygon points="17,1 959,1 959,187 943,203 1,203 1,17" fill="#07070a" stroke="rgba(236, 235, 230, 0.28)" stroke-width="1.2" />
-  <!-- Inner subtle panel -->
   <polygon points="26,14 946,14 946,178 934,190 14,190 14,26" fill="#0e0e14" stroke="rgba(236, 235, 230, 0.18)" stroke-width="1" />
   
     <polyline points="945,1 959,1 959,15" fill="none" stroke="#fcee0a" stroke-width="2" />
@@ -20,7 +18,6 @@
     <line x1="959" y1="187" x2="943" y2="203" stroke="#fcee0a" stroke-width="2" />
   
 
-  <!-- Subtle architectural vertical divider on right -->
   <line x1="690" y1="30" x2="690" y2="174" stroke="rgba(236, 235, 230, 0.18)" stroke-width="1" />
 
   <!-- Exact GL cut mark from gabriellafrance.com/src/app/icon.svg -->
@@ -29,24 +26,21 @@
     <path fill="#07070a" d="M11 22L15 18H32V25H18V39H25V35H22V29H32V46H11ZM38 18H45V39H53V46H38Z"/>
   </g>
 
-  <!-- Name + tagline -->
   <text x="116" y="74" font-family="'Bahnschrift', 'DIN Alternate', 'Franklin Gothic Medium', 'Segoe UI', system-ui, sans-serif" font-size="36" font-weight="700" letter-spacing="2.2" fill="#fcee0a">GABRIEL LAFRANCE</text>
   <text x="116" y="103" font-family="'Segoe UI', 'Helvetica Neue', Arial, system-ui, sans-serif" font-size="16.5" font-weight="500" fill="#ecebe6">Mad scientist with a bias for simplicity.</text>
 
-  <!-- Bottom left mono metadata -->
   <text x="116" y="142" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.5" letter-spacing="0.8" fill="#acadb4">FOUNDER @ APOLLO LABS  ·  @BESKARS-CODE  ·  QUEBEC, CANADA</text>
 
-  <!-- Subtle command prompt line -->
-  <text x="116" y="168" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#38c4ff">&gt;</text>
-  <text x="131" y="168" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="12" fill="#6e707d">typescript · convex · effect · rust · cuda · coding agents</text>
-  <rect class="blink" x="551" y="157" width="7" height="13" fill="#38c4ff" />
+  <!-- Standout proof prompt line (no tool laundry list) -->
+  <text x="116" y="168" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.8" fill="#38c4ff">&gt;</text>
+  <text x="131" y="168" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11.8" fill="#6e707d">1M context on 16 GB · agents that playtest · contracts over prompts</text>
+  <rect class="blink" x="615" y="157" width="7" height="13" fill="#38c4ff" />
 
   <!-- Right HUD status & metrics readout -->
   <polygon points="721,34 926,34 926,57 919,64 714,64 714,41" fill="rgba(56, 196, 255, 0.14)" stroke="rgba(56, 196, 255, 0.55)" stroke-width="1" />
   <circle class="pulse" cx="732" cy="49" r="4" fill="#38c4ff" />
   <text x="745" y="53" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#38c4ff">OPEN TO WORK</text>
 
-  <!-- Compact real telemetry highlights -->
   <text x="716" y="95" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.1" fill="#6e707d">ION ENGINE · RTX 5080</text>
   <text x="716" y="116" font-family="'Bahnschrift', 'DIN Alternate', 'Franklin Gothic Medium', 'Segoe UI', system-ui, sans-serif" font-size="22" font-weight="700" fill="#ecebe6">477 <tspan font-size="12" font-family="'JetBrains Mono', 'Cascadia Code', 'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" fill="#38c4ff">TOK/S</tspan></text>
 
